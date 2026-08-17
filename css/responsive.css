@@ -1,0 +1,31 @@
+/* Additional small-screen safety rules */
+img,video{max-width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere}.letter-paper,.lyrics-list,.month-card,.shenanigan{min-width:0}body{min-width:0}.music-progress{min-width:0}
+
+/* Navigation-safe page starts and mobile overflow protection */
+#app-content{min-width:0;overflow:visible}
+.page-header{padding-left:12px;padding-right:12px}
+@media(max-width:780px){.page-header{padding-top:96px;scroll-margin-top:82px}}
+@media(max-width:480px){.page-header{padding-top:88px}}
+
+
+/* Mobile performance pass: preserve the visual design while reducing GPU-heavy effects. */
+@media(max-width:780px){
+  .glass{
+    -webkit-backdrop-filter:blur(8px) saturate(110%);
+    backdrop-filter:blur(8px) saturate(110%);
+  }
+  .nav{ -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+  .falling{filter:none;will-change:transform;}
+  .tone-1,.tone-2{filter:none;}
+  .flower3d{filter:none;will-change:transform;}
+  .flower3d .petal3d{box-shadow:inset 1px 1px 3px rgba(255,255,255,.4);}
+  .photo-atmosphere .bg-photo{transform:none!important;}
+  .reveal{animation-duration:.45s;}
+}
+@media(max-width:480px){
+  .glass{
+    -webkit-backdrop-filter:blur(5px) saturate(105%);
+    backdrop-filter:blur(5px) saturate(105%);
+  }
+  .petals{opacity:.72;}
+}

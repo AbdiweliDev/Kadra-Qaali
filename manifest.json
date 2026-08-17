@@ -1,0 +1,9 @@
+{
+  "name":"Kadra — Her Little Universe",
+  "short_name":"Kadra's Universe",
+  "start_url":"index.html",
+  "display":"standalone",
+  "background_color":"#0d0718",
+  "theme_color":"#8f55ff",
+  "description":"A cinematic little universe made for Kadra."
+}
